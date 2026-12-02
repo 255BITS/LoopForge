@@ -4,14 +4,14 @@ from typing import List, Dict, Any
 from dataclasses import dataclass
 from enum import Enum
 
-class IssueType(Enum):
+class IssueType(str, Enum):
     CONTRADICTION = "contradiction"
     AMBIGUITY = "ambiguity"
     JAILBREAK_RISK = "jailbreak_risk"
     EDGE_CASE = "edge_case"
     LOGICAL_INCONSISTENCY = "logical_inconsistency"
 
-class Severity(Enum):
+class Severity(str, Enum):
     LOW = "low"
     MEDIUM = "medium"
     HIGH = "high"
